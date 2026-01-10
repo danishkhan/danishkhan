@@ -1,3 +1,3 @@
 ### Hi there 👋
 
-Learn more about me at https://dahhnishkhan.com/
+Learn more about me at [dahhnishkhan.com](https://dahhnishkhan.com/)
